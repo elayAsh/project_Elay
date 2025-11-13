@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1027297181765",
+    "firebase_url": "https://elayproject-39318-default-rtdb.firebaseio.com",
+    "project_id": "elayproject-39318",
+    "storage_bucket": "elayproject-39318.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1027297181765:android:ec8f2572624f2df991632c",
+        "android_client_info": {
+          "package_name": "com.example.project_elay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwQC1agC1zoI2tr5xmVcUBX-_tBM4kC3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
